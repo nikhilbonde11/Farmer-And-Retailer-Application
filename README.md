@@ -28,9 +28,8 @@ java -cp out farmer_and_retailer.Portal
 **Output**
 ```bash
 ![A console window displaying the title Farmer Login, with options for an existing farmer or a new farmer.](docs/Farmer_Login.png)
-
 ![A console window displaying the title Retailer Login, with options for an existing retailer or a new retailer.](docs/Retailer_Login.png)
-
+```
 **How to use**
 ```bash
 1. Choose **Retailer -> New user** and register (note your retailerId).
