@@ -27,11 +27,12 @@ java -cp out farmer_and_retailer.Portal
 ```
 **Output**
 ```bash
-![A console window displaying the title Farmer Login, with options for an existing farmer or a new farmer.](Farmer_Login.png)
+![A console window displaying the title Farmer Login, with options for an existing farmer or a new farmer.](docs/Farmer_Login.png)
 
-![A console window displaying the title Retailer Login, with options for an existing retailer or a new retailer.](Retailer_Login.png)
+![A console window displaying the title Retailer Login, with options for an existing retailer or a new retailer.](docs/Retailer_Login.png)
 
-## How to use
+**How to use**
+```bash
 1. Choose **Retailer -> New user** and register (note your retailerId).
 2. Choose **Farmer -> New user**, register, add a product, then **Place bid**.
 3. Log in as a retailer (**Existing user**), **View open bids** and **Make an offer**.
