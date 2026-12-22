@@ -25,6 +25,11 @@ mkdir out
 javac -d out src/main/java/farmer_and_retailer/*.java
 java -cp out farmer_and_retailer.Portal
 ```
+**Output**
+```bash
+![A console window displaying the title Farmer Login, with options for an existing farmer or a new farmer.](Farmer_Login.png)
+
+![A console window displaying the title Retailer Login, with options for an existing retailer or a new retailer.](Retailer_Login.png)
 
 ## How to use
 1. Choose **Retailer -> New user** and register (note your retailerId).
